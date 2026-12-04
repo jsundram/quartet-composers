@@ -1,6 +1,6 @@
 {
 "source": "https://en.wikipedia.org/wiki/List_of_string_quartet_composers",
-"revid": 1382735022,
+"revid": 1386877484,
 "entries": [
 {
 "title": "Gregorio Allegri",
@@ -84,6 +84,13 @@
 "birth": 1730,
 "death": 1784,
 "quartets": 2,
+"how": "N string quartets"
+},
+{
+"title": "Antonio Sacchini",
+"birth": 1730,
+"death": 1786,
+"quartets": 6,
 "how": "N string quartets"
 },
 {
