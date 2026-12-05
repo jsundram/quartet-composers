@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-04",
+ "generated": "2026-12-05",
  "imslp_pages": 4290,
  "imslp_composers": 1787,
  "imslp_arr_pages": 729,
- "roster": 885,
+ "roster": 886,
  "attributable_pages": 1742,
  "attributable_works": 2137,
  "attributable_arr": 193,
- "placed": 466,
+ "placed": 467,
  "placed_with_pages": 310,
- "placed_without_pages": 156,
+ "placed_without_pages": 157,
  "unplaced": 419,
  "offroster_composers": 1478,
  "offroster_pages": 2560,
@@ -17,7 +17,7 @@
  "sources": {
   "imslp-qid": 33,
   "wp-qid": 276,
-  "p839": 103,
+  "p839": 104,
   "cand-qid": 52,
   "name+dates": 1,
   "name+stale-death": 1
