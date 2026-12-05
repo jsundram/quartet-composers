@@ -647,6 +647,15 @@
 "wd_birth": 1746,
 "wd_death": 1792
 },
+"Antonio Sacchini": {
+"birth": 1730,
+"canonical": "Antonio Sacchini",
+"death": 1786,
+"gender": "male",
+"qid": "Q366727",
+"wd_birth": 1730,
+"wd_death": 1786
+},
 "Antonio Scontrino": {
 "birth": 1850,
 "canonical": "Antonio Scontrino",
@@ -1764,12 +1773,12 @@
 "wd_death": 2003
 },
 "Dorothy Gow": {
-"birth": 1893,
+"birth": 1892,
 "canonical": "Dorothy Gow",
 "death": 1982,
 "gender": "female",
 "qid": "Q5298438",
-"wd_birth": 1893,
+"wd_birth": 1892,
 "wd_death": 1982
 },
 "Dorothy Hindman": {
